@@ -1,0 +1,28 @@
+# documents et découpage
+pypdf
+langchain-core
+langchain-text-splitters
+
+# embeddings et base vectorielle
+sentence-transformers
+langchain-huggingface
+chromadb
+langchain-chroma
+
+# LLM
+langchain-groq
+
+# API et configuration
+fastapi
+uvicorn[standard]
+pydantic
+pydantic-settings
+python-dotenv
+
+# interface
+gradio
+
+# tests et notebook
+pytest
+httpx
+jupyter
