@@ -7,6 +7,8 @@ from starlette.exceptions import HTTPException as StarletteHTTPException
 from app.index import open_store, count_chunks
 from app.llm import LLM, LLMUnavailable, get_llm
 from app.service import answer
+import gradio as gr
+from app.interface import demo
 
 app = FastAPI(title="Copilote RH")
 
@@ -40,3 +42,5 @@ def ask(body: Question, store=Depends(get_store), llm: LLM = Depends(get_llm)):
 @app.get("/sante")
 def health(store=Depends(get_store)):
     return {"morceaux": count_chunks()}
+
+app = gr.mount_gradio_app(app, demo, path="/chat")
