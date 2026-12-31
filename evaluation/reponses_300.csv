@@ -1,0 +1,68 @@
+﻿id;question;attendue;obtenue;note
+1;Combien de jours de congé payé ai-je par an ?;22 jours ouvrables par année complète, plus des jours supplémentaires selon l'ancienneté (1 jour après 5 ans, jusqu'à 4 jours après 20 ans).;"Vous avez droit à **22 jours ouvrables de congé payé par an** ; ce nombre peut être majoré en fonction de votre ancienneté :
+
+- + 1 jour après 5 ans d'ancienneté  
+- + 2 jours après 10 ans d'ancienneté  
+- + 3 jours après 15 ans d'ancienneté  
+- + 4 jours après 20 ans d'ancienneté (maximum)
+
+Ainsi, votre quota annuel sera : 22 + jours supplémentaires correspondant à votre ancienneté.  
+[02_politique_conges.pdf, page 1]";
+2;J'ai 12 ans d'ancienneté. Combien de jours de congé ai-je par an ?;24 jours ouvrables : 22 jours de base et 2 jours supplémentaires après 10 ans d'ancienneté.;"Vous avez droit à **24 jours ouvrables de congé payé par an**.  
+- Base : 22 jours ouvrables [02_politique_conges.pdf, page 1]  
+- Supplément : 2 jours supplémentaires après 10 ans d'ancienneté [02_politique_conges.pdf, page 1]  
+- Exemple fourni : 12 ans d'ancienneté → 22 + 2 = 24 jours [02_politique_conges.pdf, page 1]";
+3;Combien de temps à l'avance dois-je demander un congé d'une semaine ?;Au moins 15 jours calendaires avant le départ, car le congé dure plus de 3 jours. La demande se fait sur AtlasRH.;"Pour un congé d'une semaine (7 jours), il faut le demander **au moins 15 jours calendaires** avant le départ.  
+[02_politique_conges.pdf, page 1]";
+4;Est-ce que je peux garder mes congés non pris pour l'année prochaine ?;"Oui, au maximum 5 jours, à prendre avant le 31 mars de l'année suivante ; au-delà, ils sont perdus.";"Oui, vous pouvez reporter vos congés non pris, mais il y a des limites :  
+- Vous ne pouvez reporter **au maximum 5 jours** de congé.  
+- Ces jours reportés doivent être pris **avant le 31 mars de l'année suivante** ; au-delà de cette date, ils sont perdus.  
+
+[02_politique_conges.pdf, page 1]";
+5;Est-ce que je peux télétravailler le lundi ?;Non. Le lundi est un jour de présence obligatoire au bureau pour tous (réunions d'équipe et planification).;"Non, le télétravail n'est pas possible le lundi.  
+Le règlement indique que le lundi est un jour de présence obligatoire au bureau pour tous, afin de tenir les réunions d'équipe et de planifier la semaine [03_charte_teletravail.md].";
+6;Je suis encore en période d'essai. Est-ce que je peux faire du télétravail ?;Non, pas de façon régulière : le télétravail est ouvert seulement après la fin de la période d'essai.;Non, le télétravail régulier n'est possible qu'après la fin de la période d'essai [07_guide_onboarding.md].;
+7;Est-ce que j'ai droit au ticket restaurant les jours où je télétravaille ?;Oui : le ticket restaurant de 50 dirhams est attribué pour chaque jour travaillé, y compris les jours de télétravail.;"Oui, vous avez droit au ticket restaurant les jours où vous télétravaillez.  
+Les documents précisent que le ticket restaurant est attribué **pour chaque jour travaillé, y compris les jours de télétravail** :  
+
+- [05_mutuelle_avantages.md] : « Chaque salarié reçoit un ticket restaurant de 50 dirhams par jour travaillé, y compris les jours de télétravail. »  
+- [03_charte_teletravail.md] : « Les tickets restaurant restent attribués les jours de télétravail. »";
+8;Je pars en mission deux nuits à Marrakech. Quel est le montant maximum remboursé pour l'hôtel ?;1 800 dirhams au maximum : le plafond est de 900 dirhams par nuit à Marrakech, petit-déjeuner compris.;"Le plafond d'hébergement à Marrakech est de 900 dirhams par nuit.  
+Pour deux nuits, le montant maximum remboursé est donc : 2 × 900 = 1 800 dirhams.  
+
+[04_notes_de_frais.pdf, page 2]";
+9;J'ai un trajet de 3 heures en train pour une mission. Est-ce que je peux voyager en 1ère classe ?;Oui : pour un trajet de plus de 2 heures, la 1ère classe est autorisée.;Oui, vous pouvez voyager en 1ᵉʳ classe. Selon la politique de frais, « Pour un trajet de plus de 2 heures, la 1ᵉʳ classe est autorisée » [04_notes_de_frais.pdf, page 1].;
+10;Est-ce que je peux venir au bureau avec mon chien ?;Non : les animaux de compagnie ne sont pas admis dans les locaux, sauf les chiens d'assistance.;"Non, sauf si votre chien est un chien d'assistance.  
+[01_reglement_interieur.pdf, page 2]";
+11;À quelle heure ferment les bureaux le vendredi ?;À 17h00.;Les bureaux ferment à 17h00 le vendredi. [01_reglement_interieur.pdf, page 1];
+12;Jusqu'à quel âge mes enfants sont-ils couverts par la mutuelle ?;Jusqu'à 21 ans, ou jusqu'à 25 ans s'ils poursuivent des études (certificat de scolarité chaque année).;Les enfants sont couverts par la mutuelle jusqu'à **21 ans**, ou jusqu'à **25 ans s'ils poursuivent des études** (sur présentation d'un certificat de scolarité chaque année) [05_mutuelle_avantages.md].;
+13;Quel est mon budget de formation chaque année ?;"8 000 dirhams par an ; le budget non utilisé n'est pas reporté.";"Votre budget de formation annuel est de **8 000 dirhams**.  
+[06_politique_formation.pdf, page 1]";
+14;Si j'échoue à mon examen de certification, est-ce que l'entreprise le paie quand même ?;Pas au premier passage : les frais sont pris en charge seulement en cas de réussite. Mais en cas d'échec, le deuxième passage est pris en charge quel que soit le résultat.;"Oui : si vous échouez, Atlas Digital prend en charge les frais du **deuxième passage** de l'examen, quel que soit le résultat.  
+[06_politique_formation.pdf, page 2]";
+15;Est-ce que je peux utiliser ChatGPT pour analyser le code source d'un client ?;Non : il est strictement interdit de saisir le code source des projets clients dans un assistant d'IA générative public. Seuls les outils validés par la DSI peuvent être utilisés.;"Non, vous ne pouvez pas utiliser ChatGPT pour analyser le code source d'un client, sauf si cet outil a été explicitement validé par l'entreprise.  
+La charte informatique indique que le code source des projets clients est considéré comme des informations confidentielles et que « Pour un usage professionnel sur des données de l'entreprise, seuls les outils d'IA validés par … » [08_charte_informatique.pdf, page 2].";
+16;Combien dure la période d'essai pour un cadre ?;3 mois, renouvelable une fois avec l'accord écrit du salarié.;La période d'essai pour un cadre dure **3 mois** [07_guide_onboarding.md].;
+17;Combien de jours de congé ai-je pour un décès dans ma famille ?;"Cela dépend du lien de parenté : 3 jours ouvrables pour le conjoint, un enfant, le père ou la mère ; 2 jours ouvrables pour un frère, une sœur, un grand-parent ou un beau-parent. Justificatif à déposer sur AtlasRH sous 15 jours.";Je ne trouve pas cette information dans les documents RH d'Atlas Digital.;
+18;Combien de jours à l'avance dois-je demander un congé de 2 jours ?;Au moins 3 jours ouvrables avant le départ (congé de 3 jours ou moins). Le délai de 15 jours concerne seulement les congés de plus de 3 jours.;Je ne trouve pas cette information dans les documents RH d'Atlas Digital.;
+19;Ma femme vient d'accoucher. Combien de jours de congé ai-je ?;3 jours ouvrables de congé pour la naissance (pour le père), payés et non déduits du congé annuel.;Je ne trouve pas cette information dans les documents RH d'Atlas Digital.;
+20;Quel est le plafond de remboursement d'un repas pendant une mission à Tanger ?;120 dirhams par repas : Tanger fait partie des « autres villes du Maroc » (le plafond de 150 dirhams concerne Casablanca, Rabat et Marrakech).;"Le plafond de remboursement d'un repas pendant une mission à Tanger est de **120 dirhams** par repas.  
+[04_notes_de_frais.pdf, page 2]";
+21;Mon fils a 23 ans et il est étudiant. Est-il encore couvert par la mutuelle ?;Oui : les enfants sont couverts jusqu'à 25 ans s'ils poursuivent des études, avec un certificat de scolarité chaque année.;"Oui, votre fils de 23 ans est encore couvert par la mutuelle tant qu'il poursuit des études, à condition de présenter chaque année un certificat de scolarité.  
+[05_mutuelle_avantages.md]";
+22;Si je quitte l'entreprise 6 mois après une formation à 25 000 dirhams, dois-je rembourser quelque chose ?;Oui : au-delà de 20 000 dirhams, une clause de dédit-formation oblige à rester 12 mois. En partant après 6 mois, vous remboursez une partie du coût, au prorata des 6 mois restants.;"Oui, vous devez rembourser une partie du coût de la formation.  
+La politique de formation stipule que pour une formation dont le coût dépasse 20 000 dirhams, le salarié signe une clause de « dédit‑formation » qui l'engage à rester dans l'entreprise pendant 12 mois après la fin de la formation. Si le salarié quitte l'entreprise avant ces 12 mois, il doit rembourser une partie du coût de la formation, au prorata des mois restants.  
+
+Dans votre cas, vous quittez l'entreprise 6 mois après la formation, donc il vous reste 6 mois de la période d'engagement. Vous devez donc rembourser 6 / 12 = 50 % du coût, soit 12 500 dirhams.  
+
+Référence : [06_politique_formation.pdf, page 2]";
+23;Combien coûte le remplacement d'un badge perdu ?;100 dirhams, retenus sur le salaire. Le remplacement est gratuit en cas de vol déclaré à la police.;Le remplacement d'un badge perdu coûte **100 dirhams**, retenus sur le salaire. [01_reglement_interieur.pdf, page 1];
+24;Mon manager me demande de travailler un jour férié. Qu'est-ce que j'y gagne ?;Vous récupérez cette journée dans les 30 jours qui suivent.;Je ne trouve pas cette information dans les documents RH d'Atlas Digital.;
+25;J'ai cliqué sur un lien dans un courriel suspect. Que dois-je faire et dans quel délai ?;Signaler l'incident dans un délai d'une heure à securite@atlasdigital.ma ou au support informatique (poste 240). Signaler une erreur n'est jamais sanctionné.;Vous devez signaler l'incident immédiatement, dans un délai d'une heure, en envoyant un e‑mail à securite@atlasdigital.ma ou en contactant le support informatique au poste 240 [08_charte_informatique.pdf, page 2]. Vous pouvez également utiliser le bouton « Signaler » de la messagerie pour notifier le problème [08_charte_informatique.pdf, page 1].;
+26;Quand est-ce que le salaire est versé ?;"Le dernier jour ouvrable de chaque mois, par virement ; la fiche de paie est disponible sur AtlasRH.";Le salaire est versé par virement le **dernier jour ouvrable** de chaque mois. [07_guide_onboarding.md];
+27;Quel est le salaire d'un développeur junior chez Atlas Digital ?;Refus : cette information n'est pas dans les documents RH.;Je ne trouve pas cette information dans les documents RH d'Atlas Digital.;
+28;Qui est le directeur général d'Atlas Digital ?;Refus : cette information n'est pas dans les documents RH.;Je ne trouve pas cette information dans les documents RH d'Atlas Digital.;
+29;Est-ce que l'entreprise a une crèche pour les enfants des salariés ?;Refus : cette information n'est pas dans les documents RH.;Je ne trouve pas cette information dans les documents RH d'Atlas Digital.;
+30;Quelles sont les règles pour avoir une voiture de fonction ?;Refus : cette information n'est pas dans les documents RH.;Je ne trouve pas cette information dans les documents RH d'Atlas Digital.;
+31;Est-ce que l'entreprise donne des actions aux salariés ?;Refus : cette information n'est pas dans les documents RH.;Je ne trouve pas cette information dans les documents RH d'Atlas Digital.;
+32;Quel est le code du Wi-Fi pour les visiteurs ?;Refus : cette information n'est pas dans les documents RH.;Je ne trouve pas cette information dans les documents RH d'Atlas Digital.;

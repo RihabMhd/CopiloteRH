@@ -9,7 +9,7 @@ class Settings(BaseSettings):
     groq_model: str = "openai/gpt-oss-20b"
     groq_timeout_seconds: int = 15
     embedding_model: str = "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2"
-    chunk_size: int = 500
+    chunk_size: int = 1000
     chunk_overlap: int = 50
     top_k: int = 4
     seuil: float = 0.35
