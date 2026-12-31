@@ -1,28 +1,28 @@
 # documents et découpage
-pypdf
-langchain-core
-langchain-text-splitters
+pypdf==7.4.2
+langchain-core==1.9.7
+langchain-text-splitters==1.2.0
 
 # embeddings et base vectorielle
-sentence-transformers
-langchain-huggingface
-chromadb
-langchain-chroma
+sentence-transformers==6.3.0
+langchain-huggingface==1.3.0
+chromadb==1.5.9
+langchain-chroma==1.2.0
 
 # LLM
-langchain-groq
+langchain-groq==1.2.1
 
 # API et configuration
-fastapi
-uvicorn[standard]
-pydantic
-pydantic-settings
-python-dotenv
+fastapi==0.169.1
+uvicorn[standard]==0.58.0
+pydantic==2.14.4
+pydantic-settings==2.16.4
+python-dotenv==1.2.5
 
 # interface
-gradio
+gradio==6.34.0
 
 # tests et notebook
-pytest
-httpx
-jupyter
+pytest==9.2.0
+httpx==0.29.0
+jupyter==1.1.1
